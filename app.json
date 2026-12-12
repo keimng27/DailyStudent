@@ -7,9 +7,8 @@
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
-    "supportsTablet": false,
-    "bundleIdentifier": "com.khiem.dailystudent"
-      }
+      "supportsTablet": false,
+      "bundleIdentifier": "com.khiem.dailystudent"
     },
     "android": {
       "adaptiveIcon": {
